@@ -1,0 +1,5 @@
+.env
+football_data.db
+.venv
+.DS_Store
+.vscode/
